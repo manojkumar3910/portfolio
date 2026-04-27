@@ -34,7 +34,7 @@ export default function Experience() {
 
                 {/* Card */}
                 <div className="ml-14 md:ml-0 md:w-1/2">
-                  <div className="glass rounded-2xl p-6 glow-card">
+                  <div className="gradient-border-card rounded-2xl p-6">
                     <div className="flex items-start gap-3 mb-4">
                       <div className="w-10 h-10 rounded-xl bg-indigo-500/10 flex items-center justify-center shrink-0 mt-0.5">
                         <FiBriefcase className="text-indigo-400" size={18} />

@@ -27,7 +27,7 @@ export default function Navbar() {
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "glass shadow-lg shadow-black/30" : "bg-transparent"
+        scrolled ? "gradient-border-card rounded-b-xl shadow-lg shadow-black/30 md:rounded-xl md:w-[calc(100%-2rem)] md:mx-auto md:top-4 md:glass" : "bg-transparent"
       }`}
     >
       <div className="section-wrap flex items-center justify-between h-16">
@@ -51,12 +51,6 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
-          <a
-            href="mailto:manojkumar773081@gmail.com"
-            className="ml-3 px-4 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium transition-colors duration-200"
-          >
-            Hire Me
-          </a>
         </nav>
 
         {/* Mobile hamburger */}
@@ -79,7 +73,7 @@ export default function Navbar() {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="md:hidden glass border-t border-white/5 overflow-hidden"
+            className="md:hidden gradient-border-card border-none mt-2 mx-4 rounded-xl overflow-hidden shadow-2xl"
           >
             <div className="flex flex-col p-4 gap-1">
               {links.map((l) => (
@@ -92,12 +86,6 @@ export default function Navbar() {
                   {l.label}
                 </a>
               ))}
-              <a
-                href="mailto:manojkumar773081@gmail.com"
-                className="mt-2 px-4 py-2 rounded-lg bg-indigo-600 text-white text-sm font-medium text-center"
-              >
-                Hire Me
-              </a>
             </div>
           </motion.div>
         )}

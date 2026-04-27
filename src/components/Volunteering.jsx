@@ -17,7 +17,7 @@ export default function Volunteering() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="glass rounded-2xl p-6 glow-card"
+              className="gradient-border-card rounded-2xl p-6"
             >
               <div className="flex items-start gap-3 mb-4">
                 <div className="w-10 h-10 rounded-xl bg-rose-500/10 flex items-center justify-center shrink-0">

@@ -18,7 +18,7 @@ export default function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.55, delay: i * 0.1, ease: "easeOut" }}
-              className="glass rounded-2xl overflow-hidden glow-card group"
+              className="gradient-border-card rounded-2xl overflow-hidden group"
             >
               {/* Header gradient bar */}
               <div className={`h-1.5 w-full bg-gradient-to-r ${proj.color}`} />

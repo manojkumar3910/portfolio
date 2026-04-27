@@ -127,12 +127,6 @@ export const education = [
   },
 ];
 
-export const certifications = [
-  { name: "MongoDB Basics Certification", issuer: "MongoDB" },
-  { name: "Big Data Computing", issuer: "NPTEL (Swayam)" },
-  { name: "Cloud Computing", issuer: "NPTEL (Swayam)" },
-];
-
 export const volunteering = [
   {
     role: "Student Volunteer – Global Development Village",

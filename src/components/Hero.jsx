@@ -104,7 +104,7 @@ export default function Hero() {
               </a>
               <a
                 href="#contact"
-                className="px-7 py-3 rounded-xl glass text-white font-semibold hover:bg-white/10 transition-all duration-200 hover:-translate-y-0.5"
+                className="px-7 py-3 rounded-xl gradient-border-card text-white font-semibold hover:bg-white/10 transition-all duration-200 hover:-translate-y-0.5"
               >
                 Get In Touch
               </a>
@@ -123,7 +123,7 @@ export default function Hero() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
-                  className="w-11 h-11 rounded-xl glass flex items-center justify-center text-slate-400 hover:text-indigo-400 hover:border-indigo-500/40 transition-all duration-200 hover:-translate-y-0.5"
+                  className="w-11 h-11 rounded-xl gradient-border-card flex items-center justify-center text-slate-400 hover:text-indigo-400 hover:border-indigo-500/40 transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <Icon size={18} />
                 </a>
@@ -144,10 +144,10 @@ export default function Hero() {
                 className="relative w-52 h-52 md:w-64 md:h-64 rounded-full p-[3px]"
                 style={{ background: "linear-gradient(135deg, #6366f1, #a855f7, #ec4899)" }}
               >
-                {/* Image slot — replace src with your photo path e.g. src="/profile.jpg" */}
+                {/* Image slot — replace src with your photo path e.g. src="/profile.png" */}
                 <div className="w-full h-full rounded-full overflow-hidden bg-[#13131f] flex items-center justify-center">
                   <img
-                    src="/profile.jpg"
+                    src="/profile.png"
                     alt="Manoj Kumar D"
                     className="w-full h-full object-cover"
                     onError={(e) => {

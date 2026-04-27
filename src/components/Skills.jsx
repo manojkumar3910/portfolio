@@ -52,7 +52,7 @@ export default function Skills() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
                 transition={{ duration: 0.5, delay: i * 0.08, ease: "easeOut" }}
-                className="glass rounded-2xl p-5 glow-card"
+                className="gradient-border-card rounded-2xl p-5"
                 style={{ borderTop: `2px solid ${meta.accent}30` }}
               >
                 {/* Category header */}
